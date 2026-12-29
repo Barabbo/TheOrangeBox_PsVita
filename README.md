@@ -1,6 +1,6 @@
 # HL2 The Orange Box for PS Vita
 
-![HL2 The Orange Box for PS Vita](media/banner.png)
+![HL2 The Orange Box for PS Vita](banner.png)
 
 Unofficial native port of the Source engine (2007) to PS Vita and PS TV:
 **Half-Life 2, Episode One, Episode Two and Portal** in a single package, started from one menu.
@@ -15,11 +15,11 @@ Captured on a real PS Vita.
 
 | Half-Life 2 | Episode One |
 |---|---|
-| ![Half-Life 2](media/half-life-2.png) | ![Episode One](media/episode-one.png) |
+| ![Half-Life 2](half-life-2.png) | ![Episode One](episode-one.png) |
 | **Episode Two** | **Portal** |
-| ![Episode Two](media/episode-two.png) | ![Portal](media/portal.png) |
+| ![Episode Two](episode-two.png) | ![Portal](portal.png) |
 
-![Game selection menu](media/menu.png)
+![Game selection menu](menu.png)
 
 ## Download
 
